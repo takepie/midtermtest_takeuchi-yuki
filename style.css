@@ -1,0 +1,61 @@
+
+body {
+    width: 900px;
+    margin: 0 auto;
+}
+
+header h2 {
+    margin-top: 50px;
+    margin-bottom: 30px;
+}
+
+aside {
+    text-align: left;
+    margin-bottom: 10px;
+}
+
+aside ul {
+    padding-left: 20px;
+    margin: 0;
+}
+
+table {
+    width: 760px;
+    border: 3px double #000;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 3px double #000;
+    padding: 8px;
+}
+
+th {
+    width: 220px;
+    text-align: center;
+    font-size: 18px;
+}
+
+td {
+    width: 540px;
+}
+
+input[type="text"] {
+    width: 400px;
+    height: 28px;
+}
+
+textarea {
+    width: 400px;
+    height: 130px;
+    resize: none;
+}
+
+input[type="submit"] {
+    margin-top: 5px;
+}
+
+footer {
+    margin-top: 10px;
+}
