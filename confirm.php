@@ -174,7 +174,7 @@ footer{
 
     <div class="button-area">
         <input type="button" value="戻る" onclick="history.back()">
-        <input type="submit" value="送信">
+        <input type="submit" name="submit" value="送信">
     </div>
 
 </form>
